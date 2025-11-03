@@ -1,0 +1,54 @@
+# Byte-compiled / caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.env/
+.env.*
+.venv/
+
+# PyInstaller
+dist/
+build/
+*.spec
+
+# Jupyter
+.ipynb_checkpoints
+
+# Distribution / packaging
+*.egg-info/
+*.egg
+*.whl
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor folders
+.vscode/
+.idea/
+
+# Logs and databases
+*.log
+*.sqlite3
+
+# Sensitive files
+*.pem
+*.key
+
+# Data / large files (optional - keep sample small CSV if you want)
+data/
+*.csv
+
+# pip cache
+pip-wheel-metadata/
+
+# PyTorch / Tensorflow checkpoints (if any)
+checkpoints/
+*.ckpt
+
+# Mac/Linux temp
+*.swp
